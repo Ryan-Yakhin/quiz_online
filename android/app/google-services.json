@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686273655538",
+    "project_id": "randomquiz-788b9",
+    "storage_bucket": "randomquiz-788b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686273655538:android:533e042e4e4964dcb8d66b",
+        "android_client_info": {
+          "package_name": "com.example.game_quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADVlhuvUr-QQCWBeGex0NRR_WvcrCB3n4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
